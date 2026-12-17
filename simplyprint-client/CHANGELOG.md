@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0-rc.29
+
+- [SimplyPrint Client 1.0.0-rc.29](https://github.com/SimplyPrint/simplyprint-client/releases/tag/1.0.0-rc.29)
+
 ## 1.0.0-rc.28
 
 - [SimplyPrint Client 1.0.0-rc.28](https://github.com/SimplyPrint/simplyprint-client/releases/tag/1.0.0-rc.28)
